@@ -11,5 +11,5 @@ import java.util.Optional;
 public interface UserRepository extends JpaRepository<User,Long> {
     Optional<User> findByEmail(String email);//프론트 엔드에서 ? 처럼 있어도 되고 없어도 되는 것
 
-    boolean exitstsByEmail(String email);//같은 이메일로 중복 가입 못하게 막기 위해 , 존재하는지 찾는 코드
+    boolean existsByEmail(String email);//같은 이메일로 중복 가입 못하게 막기 위해 , 존재하는지 찾는 코드
 }
