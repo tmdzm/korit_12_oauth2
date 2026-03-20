@@ -26,7 +26,7 @@ export function AuthProvider({ children } : AuthProviderProps) {
   };
 
   const logout = () => {
-    localStorage.removetem(TOKEN_KEY);
+    localStorage.removeItem(TOKEN_KEY);
     localStorage.removeItem(USER_KEY);
     setUser(null);
   }

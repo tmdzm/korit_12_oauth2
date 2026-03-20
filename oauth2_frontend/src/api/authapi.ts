@@ -44,7 +44,7 @@ export const signupApi = async (data:SignupRequest) : Promise<AuthResponse> => {
 }
 
 //일반 로그인
-export const logingApi = async (data:LoginRequest): Promise<AuthResponse> =>{
+export const loginApi = async (data:LoginRequest): Promise<AuthResponse> =>{
   const response = await api.post<AuthResponse>('/api/auth/login',data);
   return response.data;//data라는 키가 있다.
 }
